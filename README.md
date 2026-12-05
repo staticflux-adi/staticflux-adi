@@ -3,9 +3,9 @@
 
 ## About Me
 
-🎓 B.Tech Information Technology Student
+🎓 B.E Information Technology Student
 
-I'm passionate about software development and continuously improving my programming skills by building projects and learning modern technologies.
+Building software that solves real-world problems.
 
 ---
 ## 🌐 Socials:
